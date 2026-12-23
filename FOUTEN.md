@@ -1,0 +1,32 @@
+# Foutenregister
+
+Punten waar het spel afweek van het echte dorp. Coördinaten zijn spelcoördinaten (x, z in meters): RD-x = x + 138200, RD-y = 399800 − z. Werk deze lijst bij na elke ronde: controleren, oplossen, opnieuw testen.
+
+## Opgelost
+| Plek | Wat was er mis | Echte situatie en bron | Oplossing | Snelheid |
+|---|---|---|---|---|
+| Hele spel | Je botste tegen auto's zonder ze te raken: de botsvorm was een te grote cirkel | Maten van de automodellen zelf | Afgeronde rechthoek per auto, zelfde model en stand als het beeld | Gelijk |
+| Hele spel | Spelersauto was 2,38 m breed | Gewone auto: ongeveer 2,05 m met spiegels | Model smaller gemaakt | Gelijk |
+| Hele spel | Lopen was op de telefoon bijna niet te vinden | n.v.t. | Vaste knop Uitstappen/Instappen, ronde joystick, knop Ren | Gelijk |
+| Oostrand (x > 1800) | Wegen en stoepen ontbraken: huizen stonden in het gras | BGT liep in ons bestand maar tot RD-x 140000 | Laatste strook opgehaald en alles opnieuw gebouwd | Iets meer kaart |
+| Tuinen, hele dorp | Bijna alle tuinen waren tegels (7% gras) | Infraroodfoto's lente en zomer (Beeldmateriaal/PDOK): 40% gras, 12% border, 47% steen | Groenkaart van 0,5 m, kleur en soort bestrating per tuin gemeten | 1 kaart per tegel extra |
+| Akkers en opslagterreinen, 90 plekken | Gras waar de grond kaal is | Luchtfoto 2026 | Kale grond getekend | Gelijk |
+| Proosdijstraat en andere wegen, 210 stukken strook | Fietsstrook lag als los pad achter een stoeprand | Luchtfoto 2026: strook op de rijbaan | Stoeprand weg, zelfde klinkers waar de foto dat laat zien | Gelijk |
+| Eikenboschweg (−300, 560) | Stroken grijs en met stoeprand, omdat bomen de streepjes afdekken | Luchtfoto 2026: rode stroken, beide kanten | Alleen beoordeeld waar de weg zichtbaar is, onder bomen doorgetrokken | Gelijk |
+| Alle wegen | Wegverf bestond uit vage vlekken | Luchtfoto 2026 (12,5 cm) | Ruim 19.000 scherpe strepen en lijnstukken, breedte gemeten | 1 tekenopdracht per tegel |
+| 217 drempels en plateaus | Tanden ontbraken of waren een klodder | Luchtfoto 2026, allemaal met het oog nagelopen | Tanden in het gemeten ritme | Idem |
+| 9 zebrapaden | Scheve, samengesmolten banen | Luchtfoto 2026, allemaal met het oog nagelopen | Rechte banen van 0,5 m | Idem |
+| Wegen onder bomen en bij auto's | Autodaken en takken werden witte verf | Luchtfoto en hoogtekaart AHN | Verf moet met de weg meelopen of een vast ritme hebben | Minder werk |
+| Alle bomen | Bladeren onderin waren zwart | n.v.t. | Licht van onderaf op het blad | Gelijk |
+| Rood asfalt | Rimpelpatroon in de korrel | n.v.t. | Andere korrelberekening | Gelijk |
+
+## Open
+| Plek | Wat klopt er (nog) niet | Wat is ervoor nodig |
+|---|---|---|
+| Alle gevels | Plaats, hoogte en dakvorm zijn gemeten. Kleur van de steen, ramen, deuren en winkelpuien zijn geschat naar bouwjaar en straat | Foto's vanaf de straat. De luchtfoto toont muren niet of overbelicht |
+| (−339, 347) en (−321, 247) | Spel toont af gebouwde blokken. BAG zegt "bouw gestart", foto van april 2026 toont kale grond | Kijken hoe het er nu bij staat |
+| (−806, 895), (−29, 505), (360, 421) | Drie schuurtjes van 6 tot 19 m² ontbreken | 3DBAG heeft er geen vorm van |
+| Haaientanden, pijlen en teksten op de weg | Staan er wel, maar minder scherp dan de strepen | Eigen vormherkenning |
+| 37 fietspaden langs een rijbaan | Niet te zien of het een strook of een los pad is: er hangen bomen voor | Straatfoto of kijken ter plekke |
+| Bomen | Plek, hoogte en kroonbreedte zijn gemeten. Loof of naald is afgeleid uit kleur en vorm op de foto's; de precieze soort is een gok | Boomsoortenlijst van de gemeente |
+| Geparkeerde auto's, mensen, verkeer | Verzonnen, op echte parkeervakken en stoepen | Kan niet anders |
