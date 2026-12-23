@@ -30,6 +30,8 @@ Punten waar het spel afweek van het echte dorp. Coördinaten zijn spelcoördinat
 | Doorgetrokken en dubbele strepen | 775 lange lijnen waren nog een vage baan; dubbele strepen waren één dikke | Luchtfoto 2026 | 4.580 scherpe lijnstukken langs de gemeten lijn, dubbel waar de foto dubbel toont (`p2e_lang.py`) | Gelijk |
 | 58 rijen haaientanden en blokjes | Ronde vlekken | Luchtfoto 2026, alle rijen met het oog nagelopen | 144 driehoeken en 247 blokjes op hun echte plek en maat (`p2f_tand.py`) | Gelijk |
 | Randen van strepen | Rafelig: de oude vlek stak onder de scherpe streep uit | n.v.t. | 1.200 m² oude vlek weggehaald | Gelijk |
+| 300 losse strepen en 7 lijnen op de weg | Geen verf maar een lantaarnarm, paal, stoeprand, autodak of stam, van boven gezien | Luchtfoto 2026, alle 607 losse strepen met het oog nagelopen | Weggehaald (`p2g_schoon.py`, lijst in `wegverf.json`) | Gelijk |
+| Onderbroken dubbele middenlijn, 145 plekken | Eén dikke vlek per streepje | Luchtfoto 2026, dwars op de lijn nagemeten | Twee dunne streepjes naast elkaar (`p2h_dubbel.py`) | Gelijk |
 | Klus of race stoppen | Race begon vanzelf opnieuw, twee startpunten lagen op dezelfde plek | n.v.t. | Startpunten uit elkaar; pas weer starten als je 9 m weg bent | Gelijk |
 | Scooterrace | Tegenstanders reden op een fiets | n.v.t. | Scooters met bestuurder | Gelijk |
 | Racestuur | Turboknop werd gevraagd maar niet bewaard | n.v.t. | Bewaard. Wie het stuur al had ingesteld, moet dat één keer opnieuw doen | Gelijk |
