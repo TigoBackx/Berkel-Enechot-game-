@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><title>Berkel-Enschot</title><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#072040"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Berkel">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icoon-192.png"><link rel="apple-touch-icon" href="icoon-180.png">
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}html{height:100%;background:#072040}body{margin:0;min-height:100%;display:grid;place-items:center;padding:max(24px,env(safe-area-inset-top)) 20px max(24px,env(safe-area-inset-bottom));font:400 17px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:#fff}
+main{width:100%;max-width:400px;display:grid;gap:18px}.bord{background:#0d4c94;border-radius:14px;padding:5px;box-shadow:0 0 0 4px #0d4c94}.bord div{border:3px solid #fff;border-radius:10px;padding:14px 20px}h1{margin:0;font-size:32px;line-height:1.1;font-weight:800}.bord p{margin:6px 0 0}
+form{display:grid;gap:10px}label{font-weight:600}input,button{font:inherit;min-height:52px;border-radius:9px;border:0;padding:0 16px;width:100%}input{background:#fff;color:#0a1a2c}button{background:#f7bd18;color:#1b1400;font-weight:800;cursor:pointer}button:disabled{opacity:.6}:focus-visible{outline:3px solid #fff;outline-offset:2px}
+#st{margin:0;min-height:1.45em}#ip{margin:0;background:#0c305c;border-radius:9px;padding:12px 16px}.toon{display:flex;gap:10px;align-items:center;font-weight:400;min-height:44px}.toon input{width:22px;min-height:22px;accent-color:#f7bd18}
+</style></head>
+<body><main>
+<div class="bord"><div><h1>Berkel-Enschot</h1><p>Alleen met wachtwoord</p></div></div>
+<p id="ip" hidden><b>Op je iPhone:</b> tik eerst op Deel en kies Zet op beginscherm. Open dan de app en vul daar het wachtwoord in.</p>
+<form id="f" hidden><label for="w">Wachtwoord</label><input name="u" value="berkel" autocomplete="username" hidden><input id="w" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" required>
+<label class="toon"><input type="checkbox" onchange="document.getElementById('w').type=this.checked?'text':'password'">Laat zien wat ik typ</label><button id="k">Open het spel</button></form>
+<p id="st" role="status"></p></main><script type="module" src="slot.js"></script></body></html>
