@@ -19,6 +19,14 @@ Punten waar het spel afweek van het echte dorp. Coördinaten zijn spelcoördinat
 | Wegen onder bomen en bij auto's | Autodaken en takken werden witte verf | Luchtfoto en hoogtekaart AHN | Verf moet met de weg meelopen of een vast ritme hebben | Minder werk |
 | Alle bomen | Bladeren onderin waren zwart | n.v.t. | Licht van onderaf op het blad | Gelijk |
 | Rood asfalt | Rimpelpatroon in de korrel | n.v.t. | Andere korrelberekening | Gelijk |
+| Hele dorp | Je botste tegen niets: 5 km aan onzichtbare muurlijnen (luifels, carports, overstekken), dingen die nog niet geladen waren, een te grote cirkel om voetgangers en een tunnelmuur onder een viaduct | Zichtbare muur op ooghoogte, per 50 cm nagemeten | Botslijn alleen waar een zichtbare muur staat, hoogte telt mee, ongeladen dingen tellen niet mee. Controle: `spookmuur.py`, `rijtest.py`, `rijvrij.py` | Minder werk |
+| Alle rijstroken | 1.300 bomen, hekken, lantaarns, hagen en auto's stonden te dicht op de rijlijn | Echte wegbreedte uit de BGT | Rijstrook per weg gemeten; losse dingen naast het wegdek gezet | Gelijk |
+| Bomen langs de weg | Kronen hingen tot 1 à 2 m boven de weg en waren 40 tot 60% te breed | Wettelijke vrije hoogte: 4,5 m boven de rijbaan. Kroonbreedte uit AHN | Kroon begint boven de weg op 4,6 m, boven een fietspad op 3,2 m; breedte volgt de meting | Gelijk |
+| 6.000 struiken | Stonden midden op de stoep | BGT | Weggehaald | Sneller |
+| 10.662 dakkapelramen | Staken naast of boven hun muur uit, ook in de zijwangen | 3DBAG | Raam past nu binnen het muurvlak; schuine zijwangen hebben geen raam. Controle: `zwevend.py` | Sneller |
+| 377 plekken op de weg | Witte ronde vlek: een lantaarnkap van boven gezien | Luchtfoto 2026 | Weggehaald (`p2d_vlek.py`) | Gelijk |
+| 7 weglijnen | Route liep door gras of een vijver | BGT en luchtfoto 2026 | Niet meer gebruikt voor route en verkeer | Gelijk |
+| Telefoon | Beeld was wazig (soms maar 0,7 pixel per schermpunt) | n.v.t. | Begint op 1,8 tot 2,2 en zakt nooit onder 1,35. Eerst gaan verre details omlaag | Past zich aan |
 
 ## Open
 | Plek | Wat klopt er (nog) niet | Wat is ervoor nodig |

@@ -15,16 +15,16 @@ Rijspel in het echte Berkel-Enschot (three.js, installeerbare web-app). De map i
 6. Commit in het Nederlands en push naar `main`.
 
 ## Het dorp opnieuw bouwen
-- `bouw/alles.sh` draait alle stappen op volgorde: `p1_raster p2_photo p7_streep p2b_strook p2c_strepen p3_ground p4_build p4c_groen p5_obj p5b_tuin p6_pack p8_vrij p9_pak`. Losse stappen: `sh alles.sh "p3_ground p6_pack p8_vrij p9_pak"`.
+- `bouw/alles.sh` draait alle stappen op volgorde: `p1_raster p2_photo p7_streep p2b_strook p2c_strepen p2d_vlek p3_ground p4_build p4c_groen p5_obj p5b_tuin p6_pack p7_blad p8a_muur p8_vrij p8b_kroon p9_pak`. Losse stappen: `sh alles.sh "p3_ground p6_pack p7_blad p8a_muur p8_vrij p8b_kroon p9_pak"`. `p7_blad` leest de oorspronkelijke bomen uit `data/blad0`.
 - `p2c_strepen` haalt strepen uit de strepenkaart en wist ze daar. Zet dus eerst de kaarten van `p2_photo` terug (`data/out/mk0`) en draai `p7_streep` en `p2b_strook` opnieuw.
 - Brondata: `fetch_*.py` (BGT, BAG, 3DBAG, AHN, luchtfoto's 2026, infrarood). De kaart loopt tot RD-x 140200, niet 140000.
 - Met het oog nagelopen lijsten: `fietssym.json` (fietssymbolen) en `wegverf.json` (geen drempel, wel zebra). `kijk_drempels.py` en `kijk_strepen.py` maken controleplaatjes.
-- Controle: `geocheck.py` (kaart tegen luchtfoto), `gebouwcheck.py` (gebouwen tegen BAG en AHN), `plekken.py` (straatbeeld naast de luchtfoto), `audit.py` (obstakels op de weg).
+- Controle: `geocheck.py` (kaart tegen luchtfoto), `gebouwcheck.py` (gebouwen tegen BAG en AHN), `plekken.py` (straatbeeld naast de luchtfoto), `audit.py` (obstakels op de weg), `spookmuur.py` (botslijn zonder muur, moet 0 zijn), `rijvrij.py` (iets in een rijstrook), `zwevend.py` (raam zonder muur), `python3 rijtest.py 35 1 [1]` (automatische bestuurder die elke botsing opschrijft, laatste 1 = met voetgangers).
 
 ## Afspraken over het dorp
 - Niets verzinnen: alles uit open data of gemeten op de luchtfoto. Wat geschat is, staat in `FOUTEN.md` onder Open.
 - Gebouwen nooit weglaten om sneller te zijn. Drie beeldstanden: Vlot, Mooi, Ultra.
-- Botsen gebeurt met dezelfde vorm als het beeld (`vak` in `wereld.js` en `spel.js`). Verander je een model, controleer dan de botstest.
+- Botsen gebeurt met dezelfde vorm als het beeld (`vak` in `wereld.js` en `spel.js`). Verander je een model, controleer dan de botstest. Test álle soorten dingen, niet alleen auto's: muren, hekken, bomen, borden, hagen, mensen.
 - Lopen, scooter en auto: knop Uitstappen/Instappen of toets F.
 
 ## Opbouw van het slot
