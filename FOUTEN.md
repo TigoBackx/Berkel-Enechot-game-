@@ -58,3 +58,9 @@ Punten waar het spel afweek van het echte dorp. Coördinaten zijn spelcoördinat
 - Melding: het spel valt steeds uit en laadt opnieuw. Vermoedelijke oorzaak: te veel geheugen (niet gemeten op een echt toestel).
 - Gedaan: telefoons gebruiken minder geheugen, en na uitvallen start het spel vanzelf in een lichte stand.
 - Nog te controleren op een echte telefoon.
+
+## 23-12-2026: rondgang door het dorp
+- Hersteld: lantaarns, bomen en auto's in gebouwen of door elkaar; roodbruine ruiten; groengele klinkers; witte vlekken op de weg die takken waren; te veel mensen met felle jassen.
+- Hersteld: het spel zoekt nu zelf naar een nieuwe versie, ook tijdens het laden. De stap naar deze uitgave kan nog één of twee keer sluiten en opnieuw openen vragen.
+- Nieuw: laadpalen, boomsoorten en maximumsnelheden uit open data van de gemeente; kleuren in Koningsoord volgens het beeldkwaliteitplan (richtlijn, geen bewijs per huis).
+- Open: de meeste ramen, deuren en veel gevelkleuren zijn geschat. Niet getest op een echte telefoon.
