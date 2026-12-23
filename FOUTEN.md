@@ -11,7 +11,7 @@ Punten waar het spel afweek van het echte dorp. Coördinaten zijn spelcoördinat
 | Oostrand (x > 1800) | Wegen en stoepen ontbraken: huizen stonden in het gras | BGT liep in ons bestand maar tot RD-x 140000 | Laatste strook opgehaald en alles opnieuw gebouwd | Iets meer kaart |
 | Tuinen, hele dorp | Bijna alle tuinen waren tegels (7% gras) | Infraroodfoto's lente en zomer (Beeldmateriaal/PDOK): 40% gras, 12% border, 47% steen | Groenkaart van 0,5 m, kleur en soort bestrating per tuin gemeten | 1 kaart per tegel extra |
 | Akkers en opslagterreinen, 90 plekken | Gras waar de grond kaal is | Luchtfoto 2026 | Kale grond getekend | Gelijk |
-| Proosdijstraat en andere wegen, 210 stukken strook | Fietsstrook lag als los pad achter een stoeprand | Luchtfoto 2026: strook op de rijbaan | Stoeprand weg, zelfde klinkers waar de foto dat laat zien | Gelijk |
+| Proosdijstraat en andere wegen, 210 stukken strook | Fietsstrook lag als los pad achter een stoeprand | Luchtfoto 2026: strook op de rijbaan | Stoeprand weg. Kleur van strook en weg per stuk vergeleken: 55 stukken krijgen dezelfde klinkers, de rest is rood of grijs zoals op de foto | Gelijk |
 | Eikenboschweg (−300, 560) | Stroken grijs en met stoeprand, omdat bomen de streepjes afdekken | Luchtfoto 2026: rode stroken, beide kanten | Alleen beoordeeld waar de weg zichtbaar is, onder bomen doorgetrokken | Gelijk |
 | Alle wegen | Wegverf bestond uit vage vlekken | Luchtfoto 2026 (12,5 cm) | Ruim 19.000 scherpe strepen en lijnstukken, breedte gemeten | 1 tekenopdracht per tegel |
 | 217 drempels en plateaus | Tanden ontbraken of waren een klodder | Luchtfoto 2026, allemaal met het oog nagelopen | Tanden in het gemeten ritme | Idem |

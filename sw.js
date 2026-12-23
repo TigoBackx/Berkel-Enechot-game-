@@ -1,6 +1,6 @@
 // Slot + app. Alles in x/ is versleuteld (AES-GCM); de sleutel staat alleen op het apparaat van wie het wachtwoord invulde.
 // V = naam van de versleutelde bestandslijst. Bestandsnamen horen bij de inhoud: alleen wat veranderd is wordt opnieuw opgehaald.
-const V=/*V*/'a02d7494acbbb522b8416a9c'/*E*/,N='berkel',S=self.registration.scope,SCHIL=['index.html','slot.js','manifest.webmanifest','icoon-180.png','icoon-192.png','icoon-512.png'];
+const V=/*V*/'820df0224dca2ec73e7ca2b7'/*E*/,N='berkel',S=self.registration.scope,SCHIL=['index.html','slot.js','manifest.webmanifest','icoon-180.png','icoon-192.png','icoon-512.png'];
 const TY={html:'text/html;charset=utf-8',css:'text/css',js:'text/javascript',json:'application/json',webp:'image/webp',png:'image/png',woff2:'font/woff2',glb:'model/gltf-binary',txt:'text/plain;charset=utf-8'};
 let K=null,L=null;
 const sleutel=()=>new Promise((g,f)=>{const r=indexedDB.open('berkel-slot',1);r.onupgradeneeded=()=>r.result.createObjectStore('s');r.onerror=()=>f(r.error);r.onsuccess=()=>{const d=r.result,q=d.transaction('s').objectStore('s').get('k');q.onsuccess=()=>{d.close();g(q.result||null)};q.onerror=()=>{d.close();f(q.error)}}});
