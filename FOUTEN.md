@@ -53,3 +53,8 @@ Punten waar het spel afweek van het echte dorp. Coördinaten zijn spelcoördinat
 | Geparkeerde auto's, mensen, verkeer | Verzonnen, op echte parkeervakken en stoepen | Kan niet anders |
 | Koningsoord (−650, 72) | Naad in de bestrating tussen twee tegels | Naad wegwerken |
 | Snelweg (305, 800) | Knik in een streep | Streep rechttrekken |
+
+## 23-12-2026: spel valt uit op de telefoon
+- Melding: het spel valt steeds uit en laadt opnieuw. Vermoedelijke oorzaak: te veel geheugen (niet gemeten op een echt toestel).
+- Gedaan: telefoons gebruiken minder geheugen, en na uitvallen start het spel vanzelf in een lichte stand.
+- Nog te controleren op een echte telefoon.
