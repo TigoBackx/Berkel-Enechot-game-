@@ -35,14 +35,21 @@ Punten waar het spel afweek van het echte dorp. Coördinaten zijn spelcoördinat
 | Klus of race stoppen | Race begon vanzelf opnieuw, twee startpunten lagen op dezelfde plek | n.v.t. | Startpunten uit elkaar; pas weer starten als je 9 m weg bent | Gelijk |
 | Scooterrace | Tegenstanders reden op een fiets | n.v.t. | Scooters met bestuurder | Gelijk |
 | Racestuur | Turboknop werd gevraagd maar niet bewaard | n.v.t. | Bewaard. Wie het stuur al had ingesteld, moet dat één keer opnieuw doen | Gelijk |
+| Hele dorp | Kleur van gevels was geheel geschat | Luchtfoto 2026 staat schuin: strook muur aan de zonkant zichtbaar | 1.387 panden gemeten, 804 overgenomen van gelijke huizen; de rest blijft geschat | Gelijk |
+| Hele dorp | Luifels, carports, schuurtjes en trafohuisjes buiten de BAG ontbraken | BGT en hoogtedata | 1.244 luifels en carports en 311 bijgebouwen geplaatst; 957 luifels niet, hoogte onbetrouwbaar | Iets meer werk |
+| Heuneind, Eikenbosch en andere nieuwbouw | Platte dozen in plaats van puntdaken | Luchtfoto 2026 | 47 puntdaken; bij 21 is de goothoogte geschat | Gelijk |
+| 30 bouwplaatsen, ook (−339, 347) en (−321, 247) | Betonplaat waar niets staat | Luchtfoto april 2026 | Weggehaald | Gelijk |
+| (−806, 895), (−29, 505), (360, 421) | Stonden hier als ontbrekende schuurtjes | 3DBAG | Onterechte melding: ze staan er | Gelijk |
+| Kruisingen en rotondes | Verkeer deed overal alsof rechts voorrang heeft | Haaientanden van de luchtfoto en B6-borden | Verkeer volgt de echte voorrang en stopt bij zebra's | Gelijk |
+| Alle asfaltwegen | Rechthoekige donkere vlakken die er niet zijn | Eigen controle | Weggehaald | Gelijk |
 
 ## Open
 | Plek | Wat klopt er (nog) niet | Wat is ervoor nodig |
 |---|---|---|
-| Alle gevels | Plaats, hoogte en dakvorm zijn gemeten. Kleur van de steen, ramen, deuren en winkelpuien zijn geschat naar bouwjaar en straat | Foto's vanaf de straat. De luchtfoto toont muren niet of overbelicht |
-| (−339, 347) en (−321, 247) | Spel toont af gebouwde blokken. BAG zegt "bouw gestart", foto van april 2026 toont kale grond | Kijken hoe het er nu bij staat |
-| (−806, 895), (−29, 505), (360, 421) | Drie schuurtjes van 6 tot 19 m² ontbreken | 3DBAG heeft er geen vorm van |
+| Alle gevels | Plaats, hoogte en dakvorm zijn gemeten, de kleur bij een deel. Ramen, deuren en winkelpuien zijn geschat naar bouwjaar en straat | Foto's vanaf de straat. De luchtfoto toont muren niet of overbelicht |
 | Pijlen, teksten, overwegkruis en haaientanden onder bomen | Staan er wel, maar minder scherp dan de strepen | Eigen vormherkenning; onder takken een foto vanaf de straat |
 | 37 fietspaden langs een rijbaan | Niet te zien of het een strook of een los pad is: er hangen bomen voor | Straatfoto of kijken ter plekke |
 | Bomen | Plek, hoogte en kroonbreedte zijn gemeten. Loof of naald is afgeleid uit kleur en vorm op de foto's; de precieze soort is een gok | Boomsoortenlijst van de gemeente |
 | Geparkeerde auto's, mensen, verkeer | Verzonnen, op echte parkeervakken en stoepen | Kan niet anders |
+| Koningsoord (−650, 72) | Naad in de bestrating tussen twee tegels | Naad wegwerken |
+| Snelweg (305, 800) | Knik in een streep | Streep rechttrekken |
