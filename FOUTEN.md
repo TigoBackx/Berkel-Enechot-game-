@@ -27,6 +27,12 @@ Punten waar het spel afweek van het echte dorp. Coördinaten zijn spelcoördinat
 | 377 plekken op de weg | Witte ronde vlek: een lantaarnkap van boven gezien | Luchtfoto 2026 | Weggehaald (`p2d_vlek.py`) | Gelijk |
 | 7 weglijnen | Route liep door gras of een vijver | BGT en luchtfoto 2026 | Niet meer gebruikt voor route en verkeer | Gelijk |
 | Telefoon | Beeld was wazig (soms maar 0,7 pixel per schermpunt) | n.v.t. | Begint op 1,8 tot 2,2 en zakt nooit onder 1,35. Eerst gaan verre details omlaag | Past zich aan |
+| Doorgetrokken en dubbele strepen | 775 lange lijnen waren nog een vage baan; dubbele strepen waren één dikke | Luchtfoto 2026 | 4.580 scherpe lijnstukken langs de gemeten lijn, dubbel waar de foto dubbel toont (`p2e_lang.py`) | Gelijk |
+| 58 rijen haaientanden en blokjes | Ronde vlekken | Luchtfoto 2026, alle rijen met het oog nagelopen | 144 driehoeken en 247 blokjes op hun echte plek en maat (`p2f_tand.py`) | Gelijk |
+| Randen van strepen | Rafelig: de oude vlek stak onder de scherpe streep uit | n.v.t. | 1.200 m² oude vlek weggehaald | Gelijk |
+| Klus of race stoppen | Race begon vanzelf opnieuw, twee startpunten lagen op dezelfde plek | n.v.t. | Startpunten uit elkaar; pas weer starten als je 9 m weg bent | Gelijk |
+| Scooterrace | Tegenstanders reden op een fiets | n.v.t. | Scooters met bestuurder | Gelijk |
+| Racestuur | Turboknop werd gevraagd maar niet bewaard | n.v.t. | Bewaard. Wie het stuur al had ingesteld, moet dat één keer opnieuw doen | Gelijk |
 
 ## Open
 | Plek | Wat klopt er (nog) niet | Wat is ervoor nodig |
@@ -34,7 +40,7 @@ Punten waar het spel afweek van het echte dorp. Coördinaten zijn spelcoördinat
 | Alle gevels | Plaats, hoogte en dakvorm zijn gemeten. Kleur van de steen, ramen, deuren en winkelpuien zijn geschat naar bouwjaar en straat | Foto's vanaf de straat. De luchtfoto toont muren niet of overbelicht |
 | (−339, 347) en (−321, 247) | Spel toont af gebouwde blokken. BAG zegt "bouw gestart", foto van april 2026 toont kale grond | Kijken hoe het er nu bij staat |
 | (−806, 895), (−29, 505), (360, 421) | Drie schuurtjes van 6 tot 19 m² ontbreken | 3DBAG heeft er geen vorm van |
-| Haaientanden, pijlen en teksten op de weg | Staan er wel, maar minder scherp dan de strepen | Eigen vormherkenning |
+| Pijlen, teksten, overwegkruis en haaientanden onder bomen | Staan er wel, maar minder scherp dan de strepen | Eigen vormherkenning; onder takken een foto vanaf de straat |
 | 37 fietspaden langs een rijbaan | Niet te zien of het een strook of een los pad is: er hangen bomen voor | Straatfoto of kijken ter plekke |
 | Bomen | Plek, hoogte en kroonbreedte zijn gemeten. Loof of naald is afgeleid uit kleur en vorm op de foto's; de precieze soort is een gok | Boomsoortenlijst van de gemeente |
 | Geparkeerde auto's, mensen, verkeer | Verzonnen, op echte parkeervakken en stoepen | Kan niet anders |
