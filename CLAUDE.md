@@ -36,6 +36,7 @@ Rijspel in het echte Berkel-Enschot (three.js, installeerbare web-app). De map i
 ## Opbouw van het slot
 - `index.html` en `slot.js`: wachtwoordpagina. PBKDF2 (600.000 rondes) opent de sleutel uit `slot.json`; die komt niet-uitleesbaar in IndexedDB.
 - `sw.js`: ontsleutelt bestanden onderweg en bewaart ze (versleuteld) voor offline. `V` wordt door `slot.py` ingevuld.
+- `verversen.html`: haalt opgeslagen bestanden weg en opent de nieuwste versie; voortgang en sleutel blijven. Onversleuteld, bevat niets van het spel.
 - iPhone: de app op het beginscherm heeft een eigen opslag, dus het wachtwoord moet dáár ingevuld worden.
 
 ## Communicatie

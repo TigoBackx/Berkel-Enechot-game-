@@ -73,3 +73,8 @@ Punten waar het spel afweek van het echte dorp. Coördinaten zijn spelcoördinat
 - Nieuw naar foto: kunstwerken, borden, vangrails, lichtmasten en eiken langs de N65 en A65, enkele huizen, lantaarns, houten bruggen. Bronnen: Panoramax (Peter Bremer, CC BY-SA 4.0), standbeelden.vanderkrogt.net, tilburgwijzer.nl, bestemmingsplannen gemeente Tilburg.
 - Nieuw: mensen met echte lichaamsvormen (MakeHuman, CC0); 103 ontbrekende stukken huis (BAG).
 - Open: van 1.387 van de 11.698 panden is de gevelkleur gemeten, de rest is geschat of afgeleid. Niet getest op een echte telefoon.
+
+## 24-12-2026: oude versie blijft staan
+- Melding: na een uitgave bleef de oude versie op de telefoon staan. In een nagebootste iPhone kwam de update wel binnen; de oorzaak op het echte toestel is niet gevonden.
+- Nieuw: Instellingen, Versie: datum van je versie en de knop Spel verversen. `verversen.html` staat buiten het slot en werkt ook vanuit een oude versie. Voortgang en sleutel blijven staan.
+- Hersteld: één mislukt bestand brak de hele update af. Nu krijgt elk bestand drie kansen (`sw.js`).
