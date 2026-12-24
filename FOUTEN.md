@@ -78,3 +78,9 @@ Punten waar het spel afweek van het echte dorp. Coördinaten zijn spelcoördinat
 - Melding: na een uitgave bleef de oude versie op de telefoon staan. In een nagebootste iPhone kwam de update wel binnen; de oorzaak op het echte toestel is niet gevonden.
 - Nieuw: Instellingen, Versie: datum van je versie en de knop Spel verversen. `verversen.html` staat buiten het slot en werkt ook vanuit een oude versie. Voortgang en sleutel blijven staan.
 - Hersteld: één mislukt bestand brak de hele update af. Nu krijgt elk bestand drie kansen (`sw.js`).
+
+## 24-12-2026: racestuur
+- Melding: rijden met een stuurset lukt niet. Merk en apparaat onbekend, dus de oorzaak is niet bevestigd.
+- Nieuw: instellen in 5 stappen, daarna pas flippers, koppeling en pook. Knop in het menu zodra het spel een stuur ziet. Tijdens het instellen zie je wat er beweegt.
+- Hersteld: sturen met Xbox in de naam en pedalen die als knop binnenkomen worden herkend. Achteruit kan nu ook zonder flippers.
+- Getest met vier soorten nagebootste sturen, nooit met een echt stuur.
