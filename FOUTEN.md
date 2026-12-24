@@ -90,3 +90,9 @@ Punten waar het spel afweek van het echte dorp. Coördinaten zijn spelcoördinat
 - Nieuw: Instellingen, Racestuur en pedalen, Tegenkracht aanzetten, met een schuif voor de sterkte. Voor T300RS, T248, TX, TS-XW en TS-PC, in Chrome of Edge op de computer. Andere typen krijgen niets gestuurd en tonen een code.
 - Veilig: hooguit 60% van de motor, eerst een meting welke kant hij op duwt, 0 bij pauze, en stopt vanzelf als het spel vastloopt.
 - Getest met een nagebootst stuur, nooit met een echt stuur. Onzeker is of het stuur zijn motor vrijgeeft aan de browser.
+
+## 24-12-2026: stuur zonder instellen
+- Wens: het stuur moet vanzelf werken, zoals in een normale racegame.
+- Nieuw: het spel herkent het stuur zelf. Het eerste pedaal dat je intrapt is het gas, het volgende de rem (om te wisselen bij Instellingen). Een eigen instelling blijft staan.
+- Tegenkracht: bij de eerste rit vraagt de browser één keer toestemming, daarna start hij vanzelf. Alleen voor T300RS, T248, TX, TS-XW en TS-PC.
+- Getest met zeven soorten nagebootste sturen, nooit met een echt stuur.
