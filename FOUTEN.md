@@ -102,3 +102,9 @@ Punten waar het spel afweek van het echte dorp. Coördinaten zijn spelcoördinat
 - Nieuw: Stuurhulp, een klein Windows-programma dat de kracht uit het spel via de driver aan het stuur geeft. Het spel biedt het aan bij de eerste rit en verbindt daarna vanzelf.
 - Veilig: luistert alleen op de eigen pc en alleen naar dit spel, hooguit 60% van de motor, kracht 0 als het spel stilvalt.
 - Getest in een nagebootste Windows met een nagemaakt stuur. Nooit getest op echt Windows of met een echt stuur. Het programma is niet ondertekend, dus Windows kan waarschuwen.
+
+## 24-12-2026: kracht vanzelf aan
+- Wens: het spel openen en meteen tegenkracht hebben, zonder eerst Stuurhulp te openen.
+- Nieuw: vinkje in Stuurhulp om vanzelf mee te starten met Windows (uit te zetten met hetzelfde vinkje). Hij staat dan onzichtbaar klaar bij de klok. Het spel blijft zelf proberen te verbinden.
+- Wie de eerste Stuurhulp al had, moet die sluiten en de nieuwe downloaden bij Instellingen.
+- Getest in een nagebootste Windows, nooit op echt Windows of met een echt stuur.
