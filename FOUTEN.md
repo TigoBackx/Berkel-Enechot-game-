@@ -96,3 +96,9 @@ Punten waar het spel afweek van het echte dorp. Coördinaten zijn spelcoördinat
 - Nieuw: het spel herkent het stuur zelf. Het eerste pedaal dat je intrapt is het gas, het volgende de rem (om te wisselen bij Instellingen). Een eigen instelling blijft staan.
 - Tegenkracht: bij de eerste rit vraagt de browser één keer toestemming, daarna start hij vanzelf. Alleen voor T300RS, T248, TX, TS-XW en TS-PC.
 - Getest met zeven soorten nagebootste sturen, nooit met een echt stuur.
+
+## 24-12-2026: Stuurhulp voor Windows
+- Melding: sturen werkt, maar geen tegenkracht (T248R op Windows). Waarschijnlijk laat Windows de browser niet bij de motor; niet bevestigd op het toestel zelf.
+- Nieuw: Stuurhulp, een klein Windows-programma dat de kracht uit het spel via de driver aan het stuur geeft. Het spel biedt het aan bij de eerste rit en verbindt daarna vanzelf.
+- Veilig: luistert alleen op de eigen pc en alleen naar dit spel, hooguit 60% van de motor, kracht 0 als het spel stilvalt.
+- Getest in een nagebootste Windows met een nagemaakt stuur. Nooit getest op echt Windows of met een echt stuur. Het programma is niet ondertekend, dus Windows kan waarschuwen.
