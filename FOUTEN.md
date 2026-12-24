@@ -108,3 +108,9 @@ Punten waar het spel afweek van het echte dorp. Coördinaten zijn spelcoördinat
 - Nieuw: vinkje in Stuurhulp om vanzelf mee te starten met Windows (uit te zetten met hetzelfde vinkje). Hij staat dan onzichtbaar klaar bij de klok. Het spel blijft zelf proberen te verbinden.
 - Wie de eerste Stuurhulp al had, moet die sluiten en de nieuwe downloaden bij Instellingen.
 - Getest in een nagebootste Windows, nooit op echt Windows of met een echt stuur.
+
+## 24-12-2026: meer een game
+- Wens: springen, klimmen, mensen kunnen aanrijden, een stuur dat na een bocht terugdraait en meer te doen.
+- Nieuw: springen en klimmen op hekken, auto's en lage daken; voetgangers en fietsers die vallen en weer opstaan (kinderen springen altijd weg); in bijna elke auto instappen; zeven missies; ander rijgedrag en meer kracht naar het midden in het racestuur.
+- Hersteld: een fietser die stilstond kon bij 60 beelden per seconde nooit meer wegrijden.
+- Getest in een browser zonder videokaart. Nooit getest op een echte telefoon of met een echt stuur.
