@@ -51,8 +51,10 @@ Punten waar het spel afweek van het echte dorp. Coördinaten zijn spelcoördinat
 | 37 fietspaden langs een rijbaan | Niet te zien of het een strook of een los pad is: er hangen bomen voor | Straatfoto of kijken ter plekke |
 | Bomen | Plek, hoogte en kroonbreedte zijn gemeten. Loof of naald is afgeleid uit kleur en vorm op de foto's; de precieze soort is een gok | Boomsoortenlijst van de gemeente |
 | Geparkeerde auto's, mensen, verkeer | Verzonnen, op echte parkeervakken en stoepen | Kan niet anders |
-| Koningsoord (−650, 72) | Naad in de bestrating tussen twee tegels | Naad wegwerken |
-| Snelweg (305, 800) | Knik in een streep | Streep rechttrekken |
+| Kruising N65 | Portaal met verkeerslichten boven de weg ontbreekt, er staan losse palen | Namaken naar straatfoto |
+| Beukendreef, Schoolmeesterlaan | Vernieuwde weg en pumptrackbaan (2026) ontbreken | Foto van de nieuwe situatie |
+| Monumenten | Spitsboogramen, luiken en de gele banden in de kerk ontbreken | Namaken naar foto |
+| Fietstunnel onder het spoor | Kleur van de betonnen wanden is geschat; naast het dek loopt het pad nog wat op | Foto ter plekke |
 
 ## 23-12-2026: spel valt uit op de telefoon
 - Melding: het spel valt steeds uit en laadt opnieuw. Vermoedelijke oorzaak: te veel geheugen (niet gemeten op een echt toestel).
@@ -64,3 +66,10 @@ Punten waar het spel afweek van het echte dorp. Coördinaten zijn spelcoördinat
 - Hersteld: het spel zoekt nu zelf naar een nieuwe versie, ook tijdens het laden. De stap naar deze uitgave kan nog één of twee keer sluiten en opnieuw openen vragen.
 - Nieuw: laadpalen, boomsoorten en maximumsnelheden uit open data van de gemeente; kleuren in Koningsoord volgens het beeldkwaliteitplan (richtlijn, geen bewijs per huis).
 - Open: de meeste ramen, deuren en veel gevelkleuren zijn geschat. Niet getest op een echte telefoon.
+
+## 24-12-2026: echter op bewijs
+- Hersteld: je reed door bijna alle hekken, tuinmuurtjes en geluidsschermen heen. Ze stonden voor het botsen allemaal op één plek.
+- Hersteld: op de Burgemeester Bechtweg dook je auto bij het viaduct ruim 6 m omlaag; kuil van 2 m in de weg langs het spoor; bobbels onder viaducten; een muur dwars over het spoor bij de fietstunnel; zwevende bomen; de naad in Koningsoord en de knik in de snelwegstreep. Bron: AHN, BGT, luchtfoto 2026.
+- Nieuw naar foto: kunstwerken, borden, vangrails, lichtmasten en eiken langs de N65 en A65, enkele huizen, lantaarns, houten bruggen. Bronnen: Panoramax (Peter Bremer, CC BY-SA 4.0), standbeelden.vanderkrogt.net, tilburgwijzer.nl, bestemmingsplannen gemeente Tilburg.
+- Nieuw: mensen met echte lichaamsvormen (MakeHuman, CC0); 103 ontbrekende stukken huis (BAG).
+- Open: van 1.387 van de 11.698 panden is de gevelkleur gemeten, de rest is geschat of afgeleid. Niet getest op een echte telefoon.
