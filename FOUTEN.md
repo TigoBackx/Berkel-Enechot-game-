@@ -84,3 +84,9 @@ Punten waar het spel afweek van het echte dorp. Coördinaten zijn spelcoördinat
 - Nieuw: instellen in 5 stappen, daarna pas flippers, koppeling en pook. Knop in het menu zodra het spel een stuur ziet. Tijdens het instellen zie je wat er beweegt.
 - Hersteld: sturen met Xbox in de naam en pedalen die als knop binnenkomen worden herkend. Achteruit kan nu ook zonder flippers.
 - Getest met vier soorten nagebootste sturen, nooit met een echt stuur.
+
+## 24-12-2026: tegenkracht in het stuur
+- Melding: het stuur (Thrustmaster) geeft geen tegenkracht. Het spel las het stuur alleen uit.
+- Nieuw: Instellingen, Racestuur en pedalen, Tegenkracht aanzetten, met een schuif voor de sterkte. Voor T300RS, T248, TX, TS-XW en TS-PC, in Chrome of Edge op de computer. Andere typen krijgen niets gestuurd en tonen een code.
+- Veilig: hooguit 60% van de motor, eerst een meting welke kant hij op duwt, 0 bij pauze, en stopt vanzelf als het spel vastloopt.
+- Getest met een nagebootst stuur, nooit met een echt stuur. Onzeker is of het stuur zijn motor vrijgeeft aan de browser.
